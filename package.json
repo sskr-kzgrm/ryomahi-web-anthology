@@ -1,0 +1,11 @@
+{
+  "name": "ryomahi-web-anthology",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node --env-file=.env build.js"
+  },
+  "devDependencies": {
+    "staticrypt": "^3.0.5"
+  }
+}
