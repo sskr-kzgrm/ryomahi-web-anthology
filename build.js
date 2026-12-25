@@ -57,7 +57,7 @@ function build() {
       "--template-title",
       "りょまひWebアンソロジー「no one else to...」",
       "--template-instructions",
-      "閲覧用のパスワードを入力してください。<br><small>※無断転載・保存・AI学習への利用を固く禁じます</small>",
+      "閲覧用のパスワードを<br>入力してください。<br><small>※無断転載・保存・AI学習への利用を<br>固く禁じます</small>",
       "--template-placeholder",
       "パスワードを入力",
       "--template-button",
