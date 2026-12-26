@@ -65,7 +65,7 @@ function build() {
       "--template-remember",
       "次回から入力を省略する",
       "--template-error",
-      "パスワードが正しくありません。<br>もう一度お試しください。",
+      "パスワードが正しくありません。もう一度お試しください。",
       "--template-color-primary",
       "#4a90e2",
       "--template-color-secondary",
